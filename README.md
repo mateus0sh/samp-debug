@@ -5,7 +5,7 @@
 ---
 
 # 
-![a](https://github.com/tisiohw/samp-bypass-debug/blob/main/code_ida.png)
+![a](https://github.com/mateus0sh/samp-bypass-debug/blob/main/code_ida.png)
 
 - Documentação das Funções
   - `dword_1026DFE8` -> Valor a ser Burlado, Meio que é a variavel que indica se você está no Debug Mode ou Não.
